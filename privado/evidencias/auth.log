@@ -1,0 +1,141 @@
+Oct 13 06:17:01 srv-web01 CRON[2106]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 06:17:02 srv-web01 CRON[2106]: pam_unix(cron:session): session closed for user root
+Oct 13 07:17:01 srv-web01 CRON[2108]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 07:17:02 srv-web01 CRON[2108]: pam_unix(cron:session): session closed for user root
+Oct 13 08:02:11 srv-web01 sshd[2229]: Accepted publickey for deploy from 192.0.2.20 port 58271 ssh2: ED25519 SHA256:kQ4r1xZ0pF7sYb2nV9uLwT3aC8dHjE6mNoXgPzR5tUs
+Oct 13 08:02:11 srv-web01 sshd[2229]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Oct 13 08:17:01 srv-web01 CRON[2109]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 08:17:02 srv-web01 CRON[2109]: pam_unix(cron:session): session closed for user root
+Oct 13 08:41:09 srv-web01 sshd[2229]: pam_unix(sshd:session): session closed for user deploy
+Oct 13 09:15:30 srv-web01 sshd[2237]: Failed password for lvera from 198.51.100.8 port 51168 ssh2
+Oct 13 09:15:41 srv-web01 sshd[2245]: Accepted password for lvera from 198.51.100.8 port 45797 ssh2
+Oct 13 09:15:41 srv-web01 sshd[2245]: pam_unix(sshd:session): session opened for user lvera(uid=1001) by (uid=0)
+Oct 13 09:17:01 srv-web01 CRON[2118]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 09:17:02 srv-web01 CRON[2118]: pam_unix(cron:session): session closed for user root
+Oct 13 10:02:17 srv-web01 sshd[2245]: pam_unix(sshd:session): session closed for user lvera
+Oct 13 10:17:01 srv-web01 CRON[2124]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 10:17:02 srv-web01 CRON[2124]: pam_unix(cron:session): session closed for user root
+Oct 13 11:17:01 srv-web01 CRON[2133]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 11:17:02 srv-web01 CRON[2133]: pam_unix(cron:session): session closed for user root
+Oct 13 12:17:01 srv-web01 CRON[2136]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 12:17:02 srv-web01 CRON[2136]: pam_unix(cron:session): session closed for user root
+Oct 13 13:17:01 srv-web01 CRON[2143]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 13:17:02 srv-web01 CRON[2143]: pam_unix(cron:session): session closed for user root
+Oct 13 14:17:01 srv-web01 CRON[2149]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 14:17:02 srv-web01 CRON[2149]: pam_unix(cron:session): session closed for user root
+Oct 13 15:17:01 srv-web01 CRON[2152]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 15:17:02 srv-web01 CRON[2152]: pam_unix(cron:session): session closed for user root
+Oct 13 16:17:01 srv-web01 CRON[2161]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 16:17:02 srv-web01 CRON[2161]: pam_unix(cron:session): session closed for user root
+Oct 13 17:17:01 srv-web01 CRON[2169]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 17:17:02 srv-web01 CRON[2169]: pam_unix(cron:session): session closed for user root
+Oct 13 17:40:55 srv-web01 sshd[2246]: Accepted publickey for deploy from 192.0.2.20 port 55173 ssh2: ED25519 SHA256:kQ4r1xZ0pF7sYb2nV9uLwT3aC8dHjE6mNoXgPzR5tUs
+Oct 13 17:40:55 srv-web01 sshd[2246]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Oct 13 18:17:01 srv-web01 CRON[2177]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 18:17:02 srv-web01 CRON[2177]: pam_unix(cron:session): session closed for user root
+Oct 13 18:20:03 srv-web01 sshd[2246]: pam_unix(sshd:session): session closed for user deploy
+Oct 13 19:17:01 srv-web01 CRON[2181]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 19:17:02 srv-web01 CRON[2181]: pam_unix(cron:session): session closed for user root
+Oct 13 20:17:01 srv-web01 CRON[2184]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 20:17:02 srv-web01 CRON[2184]: pam_unix(cron:session): session closed for user root
+Oct 13 21:17:01 srv-web01 CRON[2190]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 21:17:02 srv-web01 CRON[2190]: pam_unix(cron:session): session closed for user root
+Oct 13 22:03:12 srv-web01 sshd[2257]: Failed password for invalid user ubuntu from 192.0.2.150 port 49511 ssh2
+Oct 13 22:03:19 srv-web01 sshd[2258]: Failed password for invalid user ubuntu from 192.0.2.150 port 48550 ssh2
+Oct 13 22:03:25 srv-web01 sshd[2266]: Failed password for invalid user ubuntu from 192.0.2.150 port 49440 ssh2
+Oct 13 22:03:36 srv-web01 sshd[2271]: Failed password for invalid user ubuntu from 192.0.2.150 port 51596 ssh2
+Oct 13 22:03:43 srv-web01 sshd[2278]: Failed password for invalid user ubuntu from 192.0.2.150 port 37649 ssh2
+Oct 13 22:03:55 srv-web01 sshd[2280]: Failed password for invalid user ubuntu from 192.0.2.150 port 52242 ssh2
+Oct 13 22:04:07 srv-web01 sshd[2282]: Failed password for invalid user ubuntu from 192.0.2.150 port 39071 ssh2
+Oct 13 22:04:17 srv-web01 sshd[2289]: Failed password for invalid user ubuntu from 192.0.2.150 port 38884 ssh2
+Oct 13 22:04:23 srv-web01 sshd[2297]: Failed password for invalid user ubuntu from 192.0.2.150 port 33692 ssh2
+Oct 13 22:17:01 srv-web01 CRON[2191]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 22:17:02 srv-web01 CRON[2191]: pam_unix(cron:session): session closed for user root
+Oct 13 23:17:01 srv-web01 CRON[2200]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 13 23:17:02 srv-web01 CRON[2200]: pam_unix(cron:session): session closed for user root
+Oct 14 00:17:01 srv-web01 CRON[2201]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 14 00:17:02 srv-web01 CRON[2201]: pam_unix(cron:session): session closed for user root
+Oct 14 01:12:05 srv-web01 sshd[2298]: Failed password for root from 198.51.100.200 port 31571 ssh2
+Oct 14 01:12:38 srv-web01 sshd[2302]: Failed password for root from 198.51.100.200 port 40993 ssh2
+Oct 14 01:13:16 srv-web01 sshd[2311]: Failed password for root from 198.51.100.200 port 48081 ssh2
+Oct 14 01:17:01 srv-web01 CRON[2205]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 14 01:17:02 srv-web01 CRON[2205]: pam_unix(cron:session): session closed for user root
+Oct 14 02:17:01 srv-web01 CRON[2209]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 14 02:17:02 srv-web01 CRON[2209]: pam_unix(cron:session): session closed for user root
+Oct 14 03:11:40 srv-web01 sshd[2317]: Failed password for invalid user admin from 203.0.113.45 port 40100 ssh2
+Oct 14 03:11:43 srv-web01 sshd[2323]: Failed password for invalid user test from 203.0.113.45 port 40101 ssh2
+Oct 14 03:11:45 srv-web01 sshd[2329]: Failed password for invalid user oracle from 203.0.113.45 port 40102 ssh2
+Oct 14 03:11:48 srv-web01 sshd[2337]: Failed password for invalid user ubuntu from 203.0.113.45 port 40103 ssh2
+Oct 14 03:11:51 srv-web01 sshd[2345]: Failed password for invalid user user from 203.0.113.45 port 40104 ssh2
+Oct 14 03:11:53 srv-web01 sshd[2352]: Failed password for invalid user postgres from 203.0.113.45 port 40105 ssh2
+Oct 14 03:11:56 srv-web01 sshd[2357]: Failed password for invalid user guest from 203.0.113.45 port 40106 ssh2
+Oct 14 03:11:59 srv-web01 sshd[2365]: Failed password for invalid user ftpuser from 203.0.113.45 port 40107 ssh2
+Oct 14 03:12:01 srv-web01 sshd[2373]: Failed password for invalid user git from 203.0.113.45 port 40108 ssh2
+Oct 14 03:12:03 srv-web01 sshd[2374]: Failed password for invalid user pi from 203.0.113.45 port 40109 ssh2
+Oct 14 03:12:07 srv-web01 sshd[2378]: Failed password for root from 203.0.113.45 port 40110 ssh2
+Oct 14 03:12:09 srv-web01 sshd[2387]: Failed password for invalid user mysql from 203.0.113.45 port 40111 ssh2
+Oct 14 03:12:12 srv-web01 sshd[2394]: Failed password for invalid user admin from 203.0.113.45 port 40112 ssh2
+Oct 14 03:12:15 srv-web01 sshd[2402]: Failed password for invalid user test from 203.0.113.45 port 40113 ssh2
+Oct 14 03:12:17 srv-web01 sshd[2406]: Failed password for invalid user oracle from 203.0.113.45 port 40114 ssh2
+Oct 14 03:12:19 srv-web01 sshd[2407]: Failed password for invalid user ubuntu from 203.0.113.45 port 40115 ssh2
+Oct 14 03:12:22 srv-web01 sshd[2415]: Failed password for invalid user user from 203.0.113.45 port 40116 ssh2
+Oct 14 03:12:25 srv-web01 sshd[2424]: Failed password for invalid user postgres from 203.0.113.45 port 40117 ssh2
+Oct 14 03:12:28 srv-web01 sshd[2432]: Failed password for invalid user guest from 203.0.113.45 port 40118 ssh2
+Oct 14 03:12:31 srv-web01 sshd[2437]: Failed password for invalid user ftpuser from 203.0.113.45 port 40119 ssh2
+Oct 14 03:12:33 srv-web01 sshd[2441]: Failed password for invalid user git from 203.0.113.45 port 40120 ssh2
+Oct 14 03:12:36 srv-web01 sshd[2447]: Failed password for invalid user pi from 203.0.113.45 port 40121 ssh2
+Oct 14 03:12:38 srv-web01 sshd[2449]: Failed password for root from 203.0.113.45 port 40122 ssh2
+Oct 14 03:12:41 srv-web01 sshd[2458]: Failed password for invalid user mysql from 203.0.113.45 port 40123 ssh2
+Oct 14 03:12:44 srv-web01 sshd[2463]: Failed password for invalid user admin from 203.0.113.45 port 40124 ssh2
+Oct 14 03:12:47 srv-web01 sshd[2472]: Failed password for invalid user test from 203.0.113.45 port 40125 ssh2
+Oct 14 03:12:49 srv-web01 sshd[2478]: Failed password for invalid user oracle from 203.0.113.45 port 40126 ssh2
+Oct 14 03:12:52 srv-web01 sshd[2481]: Failed password for invalid user ubuntu from 203.0.113.45 port 40127 ssh2
+Oct 14 03:12:54 srv-web01 sshd[2487]: Failed password for invalid user user from 203.0.113.45 port 40128 ssh2
+Oct 14 03:12:57 srv-web01 sshd[2496]: Failed password for invalid user postgres from 203.0.113.45 port 40129 ssh2
+Oct 14 03:13:00 srv-web01 sshd[2500]: Failed password for invalid user guest from 203.0.113.45 port 40130 ssh2
+Oct 14 03:13:02 srv-web01 sshd[2508]: Failed password for invalid user ftpuser from 203.0.113.45 port 40131 ssh2
+Oct 14 03:13:05 srv-web01 sshd[2514]: Failed password for invalid user git from 203.0.113.45 port 40132 ssh2
+Oct 14 03:13:08 srv-web01 sshd[2519]: Failed password for invalid user pi from 203.0.113.45 port 40133 ssh2
+Oct 14 03:13:10 srv-web01 sshd[2527]: Failed password for root from 203.0.113.45 port 40134 ssh2
+Oct 14 03:13:13 srv-web01 sshd[2536]: Failed password for invalid user mysql from 203.0.113.45 port 40135 ssh2
+Oct 14 03:13:15 srv-web01 sshd[2537]: Failed password for invalid user admin from 203.0.113.45 port 40136 ssh2
+Oct 14 03:13:18 srv-web01 sshd[2538]: Failed password for invalid user test from 203.0.113.45 port 40137 ssh2
+Oct 14 03:13:21 srv-web01 sshd[2543]: Failed password for invalid user oracle from 203.0.113.45 port 40138 ssh2
+Oct 14 03:13:23 srv-web01 sshd[2548]: Failed password for invalid user ubuntu from 203.0.113.45 port 40139 ssh2
+Oct 14 03:13:26 srv-web01 sshd[2556]: Failed password for invalid user user from 203.0.113.45 port 40140 ssh2
+Oct 14 03:13:29 srv-web01 sshd[2561]: Failed password for invalid user postgres from 203.0.113.45 port 40141 ssh2
+Oct 14 03:13:31 srv-web01 sshd[2568]: Failed password for invalid user guest from 203.0.113.45 port 40142 ssh2
+Oct 14 03:13:34 srv-web01 sshd[2570]: Failed password for invalid user ftpuser from 203.0.113.45 port 40143 ssh2
+Oct 14 03:13:37 srv-web01 sshd[2579]: Failed password for invalid user git from 203.0.113.45 port 40144 ssh2
+Oct 14 03:13:39 srv-web01 sshd[2586]: Failed password for invalid user pi from 203.0.113.45 port 40145 ssh2
+Oct 14 03:13:42 srv-web01 sshd[2588]: Failed password for root from 203.0.113.45 port 40146 ssh2
+Oct 14 03:13:44 srv-web01 sshd[2590]: Failed password for invalid user mysql from 203.0.113.45 port 40147 ssh2
+Oct 14 03:13:47 srv-web01 sshd[2595]: Failed password for invalid user admin from 203.0.113.45 port 40148 ssh2
+Oct 14 03:13:50 srv-web01 sshd[2599]: Failed password for invalid user test from 203.0.113.45 port 40149 ssh2
+Oct 14 03:13:52 srv-web01 sshd[2606]: Failed password for invalid user oracle from 203.0.113.45 port 40150 ssh2
+Oct 14 03:13:55 srv-web01 sshd[2610]: Failed password for invalid user ubuntu from 203.0.113.45 port 40151 ssh2
+Oct 14 03:13:58 srv-web01 sshd[2616]: Failed password for invalid user user from 203.0.113.45 port 40152 ssh2
+Oct 14 03:14:00 srv-web01 sshd[2621]: Failed password for invalid user postgres from 203.0.113.45 port 40153 ssh2
+Oct 14 03:14:04 srv-web01 sshd[2627]: Failed password for deploy from 203.0.113.45 port 40154 ssh2
+Oct 14 03:14:06 srv-web01 sshd[2635]: Failed password for deploy from 203.0.113.45 port 40155 ssh2
+Oct 14 03:14:08 srv-web01 sshd[2644]: Failed password for deploy from 203.0.113.45 port 40156 ssh2
+Oct 14 03:14:12 srv-web01 sshd[2653]: Failed password for deploy from 203.0.113.45 port 40157 ssh2
+Oct 14 03:14:14 srv-web01 sshd[2659]: Failed password for deploy from 203.0.113.45 port 40158 ssh2
+Oct 14 03:14:16 srv-web01 sshd[2662]: Failed password for deploy from 203.0.113.45 port 40159 ssh2
+Oct 14 03:14:19 srv-web01 sshd[2666]: Failed password for deploy from 203.0.113.45 port 40160 ssh2
+Oct 14 03:14:27 srv-web01 sshd[2672]: Accepted password for deploy from 203.0.113.45 port 41990 ssh2
+Oct 14 03:14:27 srv-web01 sshd[2672]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Oct 14 03:15:02 srv-web01 sudo:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/mkdir -p /var/www/html/backups
+Oct 14 03:15:02 srv-web01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy(uid=1001)
+Oct 14 03:15:41 srv-web01 sudo:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/cp /var/backups/clientes_2026.sql.gz /var/www/html/backups/
+Oct 14 03:15:41 srv-web01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy(uid=1001)
+Oct 14 03:17:01 srv-web01 CRON[2210]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 14 03:17:02 srv-web01 CRON[2210]: pam_unix(cron:session): session closed for user root
+Oct 14 03:21:33 srv-web01 sshd[2672]: pam_unix(sshd:session): session closed for user deploy
+Oct 14 04:17:01 srv-web01 CRON[2215]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 14 04:17:02 srv-web01 CRON[2215]: pam_unix(cron:session): session closed for user root
+Oct 14 05:01:12 srv-web01 sshd[2252]: Accepted publickey for deploy from 192.0.2.20 port 50646 ssh2: ED25519 SHA256:kQ4r1xZ0pF7sYb2nV9uLwT3aC8dHjE6mNoXgPzR5tUs
+Oct 14 05:01:12 srv-web01 sshd[2252]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Oct 14 05:17:01 srv-web01 CRON[2224]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct 14 05:17:02 srv-web01 CRON[2224]: pam_unix(cron:session): session closed for user root
+Oct 14 05:22:48 srv-web01 sshd[2252]: pam_unix(sshd:session): session closed for user deploy

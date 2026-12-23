@@ -1,0 +1,8 @@
+INTERCEPTACION DE PRUEBA (datos ficticios, laboratorio autorizado)
+Se capturaron dos mensajes entre equipos del laboratorio. Ninguno esta en texto claro.
+
+======== MENSAJE 1 (texto) ========
+Hcpzv pualyuv: ls hjjlzv hs zlycpkvy kl ylzwhskvz jhtiph lzal cplyulz. Whshiyh kl jvumpythjpvu: PWZZ{JLZHY_LZ_KLIPS}
+
+======== MENSAJE 2 (hexadecimal) ========
+6a5d4258440b42455f4e594544110b474a0b4844455f594a584e454a0b5f4e465b44594a470b4f4e0b474a0b584a474a0b4f4e0b594e585b4a474f44580b4e580b627b787850534459744844457448474a5d4e744844595f4a56

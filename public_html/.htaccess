@@ -1,0 +1,23 @@
+# Sin listado de carpetas
+Options -Indexes
+
+# Nunca mostrar errores de PHP al público (solo funciona con mod_php; en PHP-FPM/cPanel
+# la misma directiva ya se aplica desde lib/bootstrap.php)
+<IfModule mod_php.c>
+  php_flag display_errors off
+  php_flag expose_php off
+</IfModule>
+
+# Bloquear archivos auxiliares y ocultos
+<FilesMatch "^(_.*|\..*|.*\.(sql|md|log|bak|ini))$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+</IfModule>
+
+# Redirigir a HTTPS (descomenta cuando el certificado SSL esté activo)
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
